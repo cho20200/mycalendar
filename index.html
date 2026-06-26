@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>작업공간 | 종합 위젯 대시보드</title>
+    <!-- 구글 폰트 적용 (Outfit & Noto Sans KR) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- 상단 헤더 영역 -->
+        <header class="dashboard-header">
+            <div class="header-logo">
+                <h1>Workspace</h1>
+                <span class="badge">v1.0</span>
+            </div>
+            <div class="header-info" id="header-datetime-display">
+                <!-- 현재 날짜/시간이 여기에 동적으로 표시됩니다. -->
+                로딩 중...
+            </div>
+        </header>
+
+        <!-- 메인 대시보드 그리드 영역 -->
+        <main class="dashboard-grid">
+            <!-- 1. 시간 및 날짜 위젯 -->
+            <section class="widget-card" id="widget-time">
+                <div class="widget-header">
+                    <h3>🕒 현재 시간</h3>
+                </div>
+                <div class="widget-body empty-placeholder">
+                    <p>시간 위젯 준비 중...</p>
+                </div>
+            </section>
+
+            <!-- 2. 스톱워치 & 포모도로 타이머 -->
+            <section class="widget-card" id="widget-timer">
+                <div class="widget-header">
+                    <h3>⏱️ 타이머</h3>
+                </div>
+                <div class="widget-body empty-placeholder">
+                    <p>타이머 위젯 준비 중...</p>
+                </div>
+            </section>
+
+            <!-- 3. 일정 관리 (To-do List) 위젯 -->
+            <section class="widget-card" id="widget-todo">
+                <div class="widget-header">
+                    <h3>✅ 할 일 목록</h3>
+                </div>
+                <div class="widget-body empty-placeholder">
+                    <p>할 일 목록 위젯 준비 중...</p>
+                </div>
+            </section>
+
+            <!-- 4. 메모장 (Notepad) 위젯 -->
+            <section class="widget-card memo-theme-pink" id="widget-memo">
+                <div class="widget-header memo-header-styled">
+                    <div class="memo-title-tag">MEMO</div>
+                    <div class="memo-header-indicators">
+                        <span class="dot-ind"></span>
+                        <span class="dot-ind"></span>
+                    </div>
+                </div>
+                <div class="widget-body memo-body-styled">
+                    <ul class="memo-list" id="memo-list-items">
+                        <!-- 메모 항목이 동적으로 생성됩니다. -->
+                    </ul>
+                </div>
+                <div class="memo-footer-styled">
+                    <div class="memo-input-container">
+                        <input type="text" id="memo-input-field" placeholder="NEW MEMO..." maxlength="50">
+                        <button id="memo-add-btn">ADD</button>
+                    </div>
+                    <div class="memo-control-bar">
+                        <div class="memo-color-dots">
+                            <span class="color-dot pink active" data-color="pink"></span>
+                            <span class="color-dot yellow" data-color="yellow"></span>
+                            <span class="color-dot green" data-color="green"></span>
+                            <span class="color-dot blue" data-color="blue"></span>
+                            <span class="color-dot purple" data-color="purple"></span>
+                        </div>
+                        <div class="memo-pagination">
+                            <span class="page-num" id="memo-count-display">0 Memos</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5. D-Day 계산기 위젯 -->
+            <section class="widget-card" id="widget-dday">
+                <div class="widget-header">
+                    <h3>📅 D-Day 계산기</h3>
+                </div>
+                <div class="widget-body empty-placeholder">
+                    <p>D-Day 위젯 준비 중...</p>
+                </div>
+            </section>
+
+            <!-- 6. 추가 편의 위젯 (북마크/계산기) -->
+            <section class="widget-card" id="widget-utility">
+                <div class="widget-header">
+                    <h3>⚙️ 편의 도구</h3>
+                </div>
+                <div class="widget-body empty-placeholder">
+                    <p>편의 도구 준비 중...</p>
+                </div>
+            </section>
+        </main>
+
+        <!-- 하단 푸터 영역 -->
+        <footer class="dashboard-footer">
+            <p>&copy; 2026 Workspace. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
